@@ -1,0 +1,22 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Java/Maven
+backend/target/
+backend/.mvn/
+
+# Node/Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE/OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Managed tooling
+.manus-webdev/
